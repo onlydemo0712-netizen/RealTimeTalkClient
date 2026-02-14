@@ -1,4 +1,4 @@
-# ElderCareAI Realtime Proxy Client (Unity)
+# Realtime Proxy Client (Unity)
 
 本專案為使用 Unity 開發的即時語音 AI
 客戶端，專注於前端應用層設計，包含登入流程、聊天對象選擇、Banner
