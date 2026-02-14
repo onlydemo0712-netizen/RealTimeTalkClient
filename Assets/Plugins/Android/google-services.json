@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663319609668",
+    "project_id": "eldercareai-b159e",
+    "storage_bucket": "eldercareai-b159e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663319609668:android:1b53cb18308b4e5880d711",
+        "android_client_info": {
+          "package_name": "com.granden.eldercareai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-74XYIHWI0r0nHniXe63-Vd_Ktubgaz8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+{
+    "websocketUrl": "wss://elderai-stage-b2b6exe3cvhrcfe9.southeastasia-01.azurewebsites.net/ws ",
+    "apiUrl": "https://elderai-stage-b2b6exe3cvhrcfe9.southeastasia-01.azurewebsites.net",
+    "mode": "Online",
+    "bEnableDebugMode": true,
+    "verionInfo": "Stage Server"
+}

@@ -1,0 +1,8 @@
+Key_AccountIsEmpty, 請填寫帳號名稱
+Key_AccountTooShort, 帳號長度過短
+Key_HasNoAccount, 無此帳號
+Key_NoOneToChat, 沒有收到聊天列表
+Key_NoBannerData, 沒有收到宣導情報
+Key_InitFail, 初始化失敗
+Key_NoMicrophone, 沒有偵測到麥克風
+Key_TimeoutToZombie, 超過閒置時間限制

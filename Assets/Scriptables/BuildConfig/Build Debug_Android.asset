@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 854c95a041c27e94288834fce3f767b1, type: 3}
+  m_Name: Build Debug_Android
+  m_EditorClassIdentifier: 
+  displayName: Debug Android
+  productName: "\u5FC3\u81DF\u5065\u5EB7\u5C0F\u5E6B\u624B"
+  developmentBuild: 1
+  scriptDebugging: 1
+  connectProfiler: 0
+  deepProfiling: 0
+  appendDisplayNameAndDateToOutput: 1
+  outputDateFormat: yyyyMMdd_HHmm

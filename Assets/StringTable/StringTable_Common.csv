@@ -1,0 +1,15 @@
+Key_Confirm, 確認
+Key_Cancel, 取消
+Key_Login, 登入
+Key_Logout, 登出
+Key_LoginSuccess, 登入成功
+Key_CheckToLogout, 確定要登出嗎
+Key_LogoutTip, 請輸入ID
+Key_ChooseSomethingToDo, 選擇今天想做的事情
+Key_BackToLobby, 回大廳嗎
+Key_Male, 男
+Key_Female, 女
+Key_ErrorHappen, 發生異常 :
+Key_TalkTimes, 今日可進行句數: 
+Key_DailyQuotaExceeded, 今日的聊天額度用完囉
+Key_ComebackToConversation, 要繼續之前的對話嗎?
